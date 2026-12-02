@@ -1,5 +1,11 @@
 cff-version: 1.2.0
-title: "urban-EC-O3-workflow"
-type: software
-abstract: "Transferable workflow for urban eddy covariance ACE separation, ozone verification and nonlinear GPP-loss diagnostics."
-license: MIT
+message: "If you use this workflow, please cite our paper as below."
+authors:
+  - family-names: "Liu"
+    given-names: "Haiyang"
+  - family-names: "Zhang"
+    given-names: "Fang"
+title: "A transferable three-module diagnostic framework for urban eddy covariance: Separating anthropogenic CO2 contributions and unmasking ozone damage to carbon sinks"
+version: 1.0.0
+date-released: 2026-12-02
+url: "https://github.com/HIT-EC-Group/urban-EC-O3-workflow"
