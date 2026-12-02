@@ -1,0 +1,13 @@
+# Copy to config/local.R and edit only paths/parameters that differ locally.
+# config/local.R is excluded from version control.
+workflow_config <- list(
+  f_landuse = "data/input/Landuse_footprint_area.tif",
+  f_flux = "data/input/REddyProc_output_QC_spike_filtered.csv",
+  f_eddy = "data/input/EddyPro_raw_output.csv",
+  f_raw = "data/input/REddyProc_input_data.csv",
+  f_method_d_o3 = "data/input/Reddyproc_output_Method_D_with_O3.csv",
+  f_ozone = "data/input/O3.csv",
+  recompute_fp = FALSE,
+  use_fp_cache = TRUE,
+  seed = 42
+)

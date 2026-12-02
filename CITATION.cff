@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+title: "urban-EC-O3-workflow"
+type: software
+abstract: "Transferable workflow for urban eddy covariance ACE separation, ozone verification and nonlinear GPP-loss diagnostics."
+license: MIT

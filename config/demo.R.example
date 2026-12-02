@@ -1,0 +1,9 @@
+workflow_config <- list(
+  f_landuse = 'data/demo/Landuse_footprint_area.tif',
+  f_flux = 'data/demo/REddyProc_output_QC_spike_filtered.csv',
+  f_eddy = 'data/demo/EddyPro_raw_output.csv',
+  f_raw = 'data/demo/REddyProc_input_data.csv',
+  f_method_d_o3 = 'data/demo/Reddyproc_output_Method_D_with_O3.csv',
+  out_dir = 'outputs/moduleA',
+  recompute_fp = TRUE, use_fp_cache = TRUE, seed = 42
+)
