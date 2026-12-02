@@ -243,3 +243,6 @@ A transferable three-module diagnostic framework for urban eddy covariance: Sepa
 - A Method-D-with-O3 file must be supplied for Module B/C; the workflow does not fabricate O3.
 - Code parsing, demo execution, and real-data analysis are separate validation levels.
 - The generated demo is synthetic and does not validate scientific site results.
+
+## 12. License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
